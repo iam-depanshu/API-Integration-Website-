@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Gemini / AI tools
+.gemini/
+
+# API Keys (if you add a .env file later)
+.env
+.env.local
